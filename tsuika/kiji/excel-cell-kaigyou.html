@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エクセルのセル内改行｜Alt+Enterのやり方と、できないときの直し方｜ショートカット帳</title>
+<meta name="description" content="エクセルでセルの中で改行するには、Alt+Enterを押します。入力中か、F2で編集中に押すのがコツです。改行できないときの直し方、Alt+Enter以外の方法、セル内の改行をまとめて消す方法もまとめました。">
+<meta name="apple-itunes-app" content="app-id=6831481384">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="ショートカット帳">
+<meta property="og:title" content="エクセルのセル内改行｜Alt+Enterのやり方と、できないときの直し方｜ショートカット帳">
+<meta property="og:description" content="エクセルでセルの中で改行するには、Alt+Enterを押します。入力中か、F2で編集中に押すのがコツです。改行できないときの直し方、Alt+Enter以外の方法、セル内の改行をまとめて消す方法もまとめました。">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://shortcut-cho.pages.dev/kiji/excel-cell-kaigyou.html">
+<meta property="og:url" content="https://shortcut-cho.pages.dev/kiji/excel-cell-kaigyou.html">
+<meta property="og:image" content="https://shortcut-cho.pages.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#fbf8ef">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "エクセルのセル内改行｜Alt+Enterのやり方と、できないときの直し方",
+  "description": "エクセルでセルの中で改行するには、Alt+Enterを押します。入力中か、F2で編集中に押すのがコツです。改行できないときの直し方、Alt+Enter以外の方法、セル内の改行をまとめて消す方法もまとめました。",
+  "datePublished": "2026-12-11",
+  "dateModified": "2026-12-11",
+  "inLanguage": "ja",
+  "image": "https://shortcut-cho.pages.dev/og.png",
+  "mainEntityOfPage": "https://shortcut-cho.pages.dev/kiji/excel-cell-kaigyou.html",
+  "author": {
+    "@type": "Organization",
+    "name": "オカピ研究所",
+    "url": "https://shortcut-cho.pages.dev/"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "オカピ研究所",
+    "url": "https://shortcut-cho.pages.dev/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "トップ",
+      "item": "https://shortcut-cho.pages.dev/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "読みもの",
+      "item": "https://shortcut-cho.pages.dev/kiji/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "エクセルのセル内改行",
+      "item": "https://shortcut-cho.pages.dev/kiji/excel-cell-kaigyou.html"
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "エクセルのセル内改行のショートカットは？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Alt + Enter です。セルに入力している途中か、F2で編集している途中に、改行したい位置で押します。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Alt + Enter 以外で改行できますか？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "「折り返して全体を表示」をオンにすると、セルの幅に合わせて自動で折り返します。好きな位置で改行したいときは Alt + Enter、数式なら CHAR(10) を使います。"
+      }
+    }
+  ]
+}
+</script>
+<script defer src="../assets/main.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href=".././"><img src="../assets/icon.svg" alt="" width="34" height="34">ショートカット帳</a>
+    <nav class="nav" aria-label="サイト内">
+      <a href="../guide.html">使い方</a>
+      <a href="../kiji/">読みもの</a>
+      <a href="../support.html">よくある質問</a>
+      <a class="nav-dl" href="https://apps.apple.com/jp/app/id6831481384">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap page-head">
+    <p class="crumb"><a href="../">トップ</a> ／ <a href="./">読みもの</a> ／ エクセルのセル内改行</p>
+    <h1>エクセルのセル内改行<span class="h1-sub">Alt+Enterのやり方と、できないときの直し方</span></h1>
+    <p>エクセルで、セルの中の文章を2行に分けたい。でもEnterを押すと、下のセルへ移ってしまう。そんなときは、Alt + Enter を押します。</p>
+    <p>この記事では、セル内で改行するやり方と、うまくいかないときの直し方、Alt + Enter を使わない方法、改行をまとめて消す方法までまとめました。</p>
+    <p class="kiji-meta"><span><time datetime="2026-12-11">2026年12月11日</time> 公開</span><span>文：オカピ研究所（ショートカット帳公式サイト運営）</span></p>
+    <p class="kiji-pr">この記事には、当サイトのアプリ「ショートカット帳」の紹介が含まれます。</p>
+  </div>
+
+  <div class="wrap doc-layout">
+    <nav class="toc" aria-label="この記事の目次">
+      <b>もくじ</b>
+      <ol>
+        <li><a href="#answer">結論</a></li>
+        <li><a href="#yarikata">Alt + Enter のやり方</a></li>
+        <li><a href="#dekinai">改行できないとき</a></li>
+        <li><a href="#alt-igai">Alt + Enter 以外の方法</a></li>
+        <li><a href="#kesu">改行をまとめて消す</a></li>
+        <li><a href="#hoka">ほかのアプリとの違い</a></li>
+        <li><a href="#faq">よくある質問</a></li>
+        <li><a href="#sources">出典</a></li>
+      </ol>
+    </nav>
+
+    <article class="doc">
+
+      <section id="answer">
+        <div class="answer">
+          <span class="answer-label">結論</span>
+          <h2>セル内の改行は Alt + Enter</h2>
+<ul class="dots">
+<li><b>改行：</b><kbd class="key">Alt + Enter</kbd>。セルに入力している途中か、編集している途中に押します。</li>
+<li><b>入っている文字の途中で改行：</b><kbd class="key">F2</kbd> で編集を始め、改行したい位置で Alt + Enter を押します。</li>
+<li><b>確定：</b>入力が終わったら、Enterを押します。</li>
+<li><b>自動で折り返す：</b>「折り返して全体を表示」をオンにします。</li>
+<li><b>改行をまとめて消す：</b><kbd class="key">Ctrl + H</kbd> の「検索する文字列」で <kbd class="key">Ctrl + J</kbd> を押します。</li>
+</ul>
+        </div>
+      </section>
+
+      <section id="yarikata">
+        <h2><span class="no">01</span>Alt + Enter でセル内改行するやり方</h2>
+<ol class="howto">
+<li>改行したいセルを選び、<kbd class="key">F2</kbd> を押します。ダブルクリックでもかまいません。</li>
+<li>改行したい位置に、カーソルを動かします。</li>
+<li><kbd class="key">Alt + Enter</kbd> を押します。</li>
+<li>入力が終わったら、Enterで確定します。</li>
+</ol>
+<p>新しく文字を入れている途中なら、F2はいりません。1行目を打ったら Alt + Enter、2行目を打って Enter です。</p>
+      </section>
+
+      <section id="dekinai">
+        <h2><span class="no">02</span>改行できないとき</h2>
+<ul class="dots">
+<li><b>Altを押したまま、Enterを押す：</b>Altを先に押して、押したままEnterを押します。</li>
+<li><b>入力中か編集中に押す：</b>セルを選んだだけの状態ではなく、文字を入力している途中か、F2で編集している途中に押します。</li>
+<li><b>2行目が見えない：</b>行の高さを手で変えていると、改行しても高さが広がりません。行番号の下の境目をダブルクリックすると、文字に合わせて高さが広がります。</li>
+<li><b>1行に見えてしまう：</b>Alt + Enter で改行すると、「折り返して全体を表示」が自動でオンになります。これをオフにすると、改行が1行に並んで見えるので、オンのままにします。</li>
+<li><b>キーそのものが効かない：</b><a href="shortcut-tsukaenai.html">ショートカットキーが使えない・効かないときの直し方</a>を確かめてください。</li>
+</ul>
+      </section>
+
+      <section id="alt-igai">
+        <h2><span class="no">03</span>Alt + Enter を使わない方法</h2>
+<h3>折り返して全体を表示</h3>
+<p>セルの幅に合わせて、文字を自動で折り返します。好きな位置ではなく、幅に合わせて折り返したいときに使います。ホームの「折り返して全体を表示」を押すか、<kbd class="key">Ctrl + 1</kbd> で「セルの書式設定」を開き、「配置」の「折り返して全体を表示」に印を付けます。</p>
+<h3>数式で改行を入れる：CHAR(10)</h3>
+<p>2つのセルの文字を、改行でつないで1つのセルにまとめたいときは、数式を使います。たとえば <code>=A1&amp;CHAR(10)&amp;B1</code> と入れると、A1とB1の文字が2行になって入ります。CHAR(10)が改行を表します。このとき、セルの「折り返して全体を表示」をオンにしておきます。</p>
+      </section>
+
+      <section id="kesu">
+        <h2><span class="no">04</span>セル内の改行をまとめて消す</h2>
+<p>ほかのシステムから貼り付けたデータなどで、セル内の改行をまとめて消したいときは、置換を使います。</p>
+<ol class="howto">
+<li>改行を消したい範囲を選びます。</li>
+<li><kbd class="key">Ctrl + H</kbd> で「置換」を開きます。</li>
+<li>「検索する文字列」の欄で <kbd class="key">Ctrl + J</kbd> を押します。見た目はほとんど変わりませんが、改行が入っています。</li>
+<li>「置換後の文字列」は空のまま（または空白を1つ）にします。</li>
+<li>「すべて置換」を押します。</li>
+</ol>
+<p>数式で消すなら、<code>=SUBSTITUTE(A1,CHAR(10),"")</code> で、A1の改行を取り除いた文字が出ます。置換の使い方は、<a href="kensaku-chikan-shortcut.html">検索・置換のショートカット</a>にまとめています。</p>
+      </section>
+
+      <section id="hoka">
+        <h2><span class="no">05</span>Wordやチャットでの改行との違い</h2>
+<p>改行のキーは、アプリによって違います。</p>
+<div class="cmp-wrap"><table class="cmp">
+<thead><tr><th scope="col">アプリ</th><th scope="col">改行のキー</th></tr></thead>
+<tbody>
+<tr><th scope="row">Excel（セルの中）</th><td data-label="改行のキー"><kbd class="key">Alt + Enter</kbd></td></tr>
+<tr><th scope="row">Word</th><td data-label="改行のキー"><kbd class="key">Enter</kbd> で新しい段落、<kbd class="key">Shift + Enter</kbd> で段落の中の改行</td></tr>
+<tr><th scope="row">Teams・Slackなどのチャット</th><td data-label="改行のキー"><kbd class="key">Shift + Enter</kbd>（Enterだけだと送信）</td></tr>
+</tbody></table></div>
+      </section>
+
+      <section id="faq">
+        <h2>よくある質問</h2>
+        <h3 class="faq-q">エクセルのセル内改行のショートカットは？</h3>
+        <p>Alt + Enter です。セルに入力している途中か、F2で編集している途中に、改行したい位置で押します。</p>
+        <h3 class="faq-q">Alt + Enter 以外で改行できますか？</h3>
+        <p>「折り返して全体を表示」をオンにすると、セルの幅に合わせて自動で折り返します。好きな位置で改行したいときは Alt + Enter、数式なら CHAR(10) を使います。</p>
+      </section>
+
+      <section id="sources">
+        <h2>出典</h2>
+        <ul class="dots src-list">
+          <li><a href="https://support.microsoft.com/ja-jp/excel/insert-a-line-break-in-a-cell">セル内に改行を挿入する（Microsoft サポート）</a></li>
+          <li><a href="https://support.microsoft.com/ja-jp/excel/wrap-text-in-a-cell-in-excel">Excel でセル内の文字列を折り返す（Microsoft サポート）</a></li>
+          <li><a href="https://support.microsoft.com/ja-jp/accessibility/excel/keyboard-shortcuts-in-excel">Excel のキーボード ショートカット（Microsoft サポート）</a></li>
+        </ul>
+        <p class="src-note">いずれも2026年12月11日に確認しました。ExcelのWindowsデスクトップ版向けです。Mac版・Web版では操作が異なる場合があります。</p>
+      </section>
+
+      <section>
+        <h2>あわせて読みたい</h2>
+        <ul class="related">
+          <li><a href="function-key-excel.html">ファンクションキーでExcelを速くする<small>F2・F4・F12だけ覚える</small></a></li>
+          <li><a href="excel-cell-shoshiki-shortcut.html">Excelのセルの書式設定ショートカット<small>Ctrl+1で表示形式・罫線・塗りつぶしを変える</small></a></li>
+          <li><a href="excel-shortcut-ichiran.html">Excelのショートカット一覧<small>表づくりが速くなる33種</small></a></li>
+          <li><a href="excel-shortcut-oboekata.html">エクセルのショートカットを覚えるコツ<small>3つずつ・翌日復習で身につける</small></a></li>
+          <li><a href="./">読みもの一覧<small>ショートカット・覚え方の記事</small></a></li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Excelのキーは、表づくりで使うものから</h2>
+        <p>ショートカット帳には、Excelのショートカット33種が入っています。この記事で使った F2（セルを編集する）と Ctrl + 1（セルの書式設定を開く）も収録しています。Alt + Enter のように、アプリに入っていない操作は、自分で登録して一緒に復習できます。</p>
+        <p style="margin-top:24px">
+<a class="btn btn-store" href="https://apps.apple.com/jp/app/id6831481384">
+            <img class="store-mark" src="../assets/icon.svg" alt="" width="34" height="34">
+            <span class="store-text"><small>App Storeで</small><b>¥300でダウンロード</b></span>
+          </a>
+        </p>
+      </section>
+
+    </article>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand"><img src="../assets/icon.svg" alt="" width="40" height="40"><div>ショートカット帳<small>ショートカット100種と自分用メモを毎日復習するiPhone・iPadアプリ</small></div></div>
+      <ul class="footer-nav">
+        <li><a href="../guide.html">使い方</a></li>
+        <li><a href="../kiji/">読みもの</a></li>
+        <li><a href="../support.html">よくある質問</a></li>
+        <li><a href="../support.html#contact">お問い合わせ</a></li>
+        <li><a href="../privacy.html">プライバシーポリシー</a></li>
+        <li><a href="https://apps.apple.com/jp/app/id6831481384">App Store</a></li>
+      </ul>
+    </div>
+    <p class="copyright">サイト運営：オカピ研究所　／　アプリ開発：Reki Kato<br>© 2026 Reki Kato</p>
+  </div>
+</footer>
+
+</body>
+</html>
